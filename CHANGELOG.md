@@ -1,3 +1,11 @@
+## 📦 Release 0.11.0 (2026-12-28)
+
+### ✨ Features
+- update dependencies, fix devtools
+
+### 🐛 Bug Fixes
+- semantic release fix
+
 ## 📦 Release 0.10.0 (2026-11-27)
 ### ✨ Features
 - update dependencies
